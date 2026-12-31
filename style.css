@@ -1,17 +1,32 @@
-:root{color-scheme:light dark;--fond:light-dark(#f3f9ff,#1b1a2c);--feuille:light-dark(#fff,#26253b);--encre:light-dark(#17355e,#f4ebdc);--doux:light-dark(#4f6b90,#b9afc4);--trait:light-dark(#cfe2f2,#3c3a55);--lien:light-dark(#1b63d1,#a9bcf5);--ciel:light-dark(#38a7f0,#0e1230),light-dark(#a5dbff,#232452) 50%,light-dark(#fff0d6,#4a3f75) 82%;--soleil:light-dark(#ffd95a,#0000);--halo:light-dark(#fff3b0a0,#0000)}
+/* Les quatre pages. Couleurs et lettres de l'app : Partage/Couleurs.swift, Partage/Ciel.swift, App/Composants/Elements.swift.
+   Le corail ne sert qu'à un bouton qui agit : il n'y en a pas encore ici. */
+:root{color-scheme:light dark;--fond:#f7f8fb;--feuille:#fff;--encre:#19244a;--doux:#66708f;--trait:#e6e8ef;--lien:#2a5bd7;--ciel:#a9d2f5,#d9ebfa 46%,#fbf5ea 88%;--lueur:#fff6d9b3;--ombre:0 14px 44px #19244a24}
+@media (prefers-color-scheme:dark){:root{--fond:#1b1a2c;--feuille:#26253b;--encre:#f4ebdc;--doux:#b9afc4;--trait:#3c3a55;--lien:#8fa8f0;--ciel:#16184e,#48348c 52%,#a5578f 88%;--lueur:#fff0;--ombre:none}}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-header{padding:28px 20px 34px;background:linear-gradient(transparent 82%,var(--fond)),radial-gradient(circle at 84% 34px,var(--soleil) 0 30px,var(--halo) 32px,#fff3b000 170px),linear-gradient(var(--ciel))}
-header img{width:min(430px,88%);height:auto;display:block;margin:0 auto}
-main{max-width:680px;margin:0 auto;padding:12px 20px 64px}
-h1,h2{font-family:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance}
-h1{font-size:clamp(32px,7vw,46px);margin:12px 0 10px}
-h2{font-size:24px;margin:40px 0 8px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+header{padding:34px 20px 44px;background:linear-gradient(#0000 74%,var(--fond)),radial-gradient(circle at 82% 26%,var(--lueur),#fff0 190px),linear-gradient(var(--ciel),var(--fond))}
+header img{width:min(400px,88%);height:auto;display:block;margin:0 auto}
+main{max-width:640px;margin:0 auto;padding:16px 20px 64px}
+h1,h2{font-family:ui-serif,"New York","Iowan Old Style",Georgia,serif;font-weight:600;letter-spacing:-.012em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(27px,8.4vw,46px);margin:12px 0 10px}
+h2{font-size:22px;margin:34px 0 6px}
 p,ul{margin:0 0 14px}
 ul{padding-left:22px}
-a{color:var(--lien)}
-.accroche{font-size:20px;color:var(--doux)}
-.carte{background:var(--feuille);border:1px solid var(--trait);border-radius:20px;padding:18px 20px;margin:20px 0}
+strong{font-weight:600}
+a{color:var(--lien);text-decoration-thickness:1px;text-underline-offset:3px}
+.accroche{font-size:19px;color:var(--doux)}
+.carte{background:var(--feuille);border:1px solid var(--trait);border-radius:22px;padding:18px 20px;margin:20px 0}
 .carte p:last-child{margin:0}
+.carte ul{list-style:none;padding:0}
+.carte li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:5px 0;border-top:1px solid var(--trait)}
+.carte li a{min-width:min-content;margin:-4px 0;padding:9px 0;font-weight:600;text-align:right}
+p[id]{scroll-margin-top:20px}
+#en{margin-top:56px;padding-top:24px;border-top:1px solid var(--trait)}
+.accueil main{padding-top:0;text-align:center}
+.accueil p{text-wrap:balance}
+.accueil .bientot{display:inline-flex;align-items:center;gap:14px;margin:8px 0 22px;padding:12px 22px 12px 12px;text-align:left;font-weight:600;line-height:1.35;box-shadow:var(--ombre)}
+.bientot span{max-width:9.6em}
+.bientot img{width:56px;height:56px;border-radius:13px;flex:none}
 footer{border-top:1px solid var(--trait);padding:22px 20px 48px;text-align:center;color:var(--doux);font-size:15px}
 footer a{display:inline-block;margin:0 8px;padding:6px 0;white-space:nowrap}
